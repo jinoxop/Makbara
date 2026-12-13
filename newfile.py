@@ -9,7 +9,7 @@ import sys
 import traceback
 
 
-BOT_TOKEN = "9081817050:AAGAb0iq5L5KvQLvqhBvp9-GNIkgWXJ2ac0"
+BOT_TOKEN = "9076439528:AAGz859KH0RLmbt_orB0FMvJIzAi41DQfGw"
 API_URL = "https://nirob-x-info.vercel.app/info?uid="
 
 LAG_START_DELAY = 30         
